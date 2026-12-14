@@ -127,7 +127,7 @@ parser.add_argument("-output_intermediates", action="store_true", help='Whether 
 parser.add_argument("-seqs_per_struct", type=int, default=1, help="The number of sequences to generate for each structure (default: 1)")
 parser.add_argument("-relax_max_iterations", type=int, default=200, help="OpenMM minimization max iterations per relax cycle (default: 200)")
 parser.add_argument("-relax_restraint_k", type=float, default=2.0, help="Backbone harmonic restraint strength in kcal/mol/A^2 (default: 2.0)")
-parser.add_argument("-relax_platform", type=str, default="CPU", choices=["CPU", "CUDA", "OpenCL"], help="OpenMM platform to use for minimization (default: CPU)")
+parser.add_argument("-relax_platform", type=str, default="CPU", choices=["CPU", "CUDA", "HIP", "OpenCL"], help="OpenMM platform to use for minimization (default: CPU)")
 
 # ProteinMPNN-Specific Arguments
 parser.add_argument("-checkpoint_path", type=str, default=os.path.join(script_dir, 'ProteinMPNN/vanilla_model_weights/v_48_020.pt'), help=f"The path to the ProteinMPNN weights you wish to use, default {os.path.join(script_dir, 'ProteinMPNN/vanilla_model_weights/v_48_020.pt')}")

@@ -492,7 +492,7 @@ parser.add_argument("-relax_convergence_score", type=float, default=0.1, help="C
 parser.add_argument("-relax_convergence_max_cycles", type=int, default=1, help="Design is considered converged if it meets both convergence criteria for n consecutive cycles (default: 1)")
 parser.add_argument("-relax_max_iterations", type=int, default=1000, help="OpenMM minimization max iterations per relax cycle (default: 1000)")
 parser.add_argument("-relax_restraint_k", type=float, default=3.0, help="Backbone harmonic restraint strength in kcal/mol/A^2 (default: 3.0)")
-parser.add_argument("-relax_platform", type=str, default="CPU", choices=["CPU", "CUDA", "OpenCL"], help="OpenMM platform to use for minimization (default: CPU)")
+parser.add_argument("-relax_platform", type=str, default="CPU", choices=["CPU", "CUDA", "HIP", "OpenCL"], help="OpenMM platform to use for minimization (default: CPU)")
 
 # ProteinMPNN-Specific Arguments
 parser.add_argument("-checkpoint_path", type=str, default=os.path.join(script_dir, 'ProteinMPNN/vanilla_model_weights/v_48_020.pt'), help=f"The path to the ProteinMPNN weights you wish to use, default {os.path.join(script_dir, 'ProteinMPNN/vanilla_model_weights/v_48_020.pt')}")
